@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/000b917f-028b-47db-b147-c8e9eeff53a3" alt="Username Catcher Banner">
 
   <h1>Username Catcher & Fragment Sniper</h1>
 
